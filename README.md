@@ -119,6 +119,5 @@ Password: emp@123
 ## Future Improvements
 
 - CSRF protection
-- Automated testing
 - Audit logging
 - Improved exception handling
